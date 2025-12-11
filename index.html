@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="SALMA.CC - Premium quality products and services. Discover elegance and excellence.">
+    <title>SALMA.CC | Welcome</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <nav>
+            <a href="index.html" class="logo">SALMA<span>.CC</span></a>
+            <ul class="nav-links">
+                <li><a href="home.html">Home</a></li>
+                <li><a href="about.html">About Me</a></li>
+                <li><a href="products.html">Products</a></li>
+            </ul>
+            <div class="menu-toggle" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-background">
+            <!-- Image from Unsplash - Free to use -->
+            <img src="https://images.unsplash.com/photo-1557682250-33bd709cbe85?w=1920&q=80" alt="Abstract luxury background">
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>Welcome to SALMA.CC</h1>
+            <p>Experience the perfect blend of elegance and innovation. We bring you premium quality products crafted with passion and precision.</p>
+            <div class="btn-group">
+                <a href="products.html" class="btn btn-primary">Explore Products</a>
+                <a href="about.html" class="btn btn-secondary">Learn More</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="section">
+        <div class="section-header">
+            <h2>Why Choose Us</h2>
+            <div class="section-divider"></div>
+            <p>Discover what makes SALMA.CC your premier destination for excellence</p>
+        </div>
+        <div class="features">
+            <div class="feature">
+                <div class="feature-icon">&#9733;</div>
+                <h3>Premium Quality</h3>
+                <p>Only the finest materials and craftsmanship go into everything we offer</p>
+            </div>
+            <div class="feature">
+                <div class="feature-icon">&#9829;</div>
+                <h3>Passion Driven</h3>
+                <p>Every product is created with love and attention to detail</p>
+            </div>
+            <div class="feature">
+                <div class="feature-icon">&#10003;</div>
+                <h3>Trusted Service</h3>
+                <p>Building lasting relationships through exceptional customer care</p>
+            </div>
+            <div class="feature">
+                <div class="feature-icon">&#9889;</div>
+                <h3>Innovation</h3>
+                <p>Constantly evolving to bring you the latest and greatest</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="section" style="text-align: center; background: linear-gradient(135deg, rgba(212, 175, 55, 0.1) 0%, rgba(196, 30, 58, 0.1) 100%); border-radius: 20px; margin: 2rem auto;">
+        <h2 style="color: var(--color-gold); margin-bottom: 1rem;">Ready to Get Started?</h2>
+        <p style="color: var(--color-gray); margin-bottom: 2rem; max-width: 500px; margin-left: auto; margin-right: auto;">Join us on a journey of excellence and discover what SALMA.CC has to offer.</p>
+        <a href="home.html" class="btn btn-primary">Enter Site</a>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>SALMA.CC</h4>
+                <p>Your destination for premium quality products and exceptional service. Elegance meets excellence.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="home.html">Home</a></li>
+                    <li><a href="about.html">About Me</a></li>
+                    <li><a href="products.html">Products</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Contact</h4>
+                <p>Email: info@salma.cc</p>
+                <p>Follow us on social media</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 SALMA.CC. All rights reserved. Made with <span>&hearts;</span></p>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+        function toggleMenu() {
+            document.querySelector('.nav-links').classList.toggle('active');
+        }
+    </script>
+</body>
+</html>

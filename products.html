@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="SALMA.CC Products - Browse our collection of premium quality products">
+    <title>Products | SALMA.CC</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <nav>
+            <a href="index.html" class="logo">SALMA<span>.CC</span></a>
+            <ul class="nav-links">
+                <li><a href="home.html">Home</a></li>
+                <li><a href="about.html">About Me</a></li>
+                <li><a href="products.html" class="active">Products</a></li>
+            </ul>
+            <div class="menu-toggle" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Page Header -->
+    <div class="page-header">
+        <h1>Our Products</h1>
+        <p>Discover our curated collection of premium products crafted with excellence</p>
+    </div>
+
+    <!-- Featured Products Section -->
+    <section class="section">
+        <div class="section-header">
+            <h2>Featured Collection</h2>
+            <div class="section-divider"></div>
+            <p>Handpicked favorites from our premium selection</p>
+        </div>
+        <div class="card-grid">
+            <div class="card">
+                <div class="card-image">
+                    <!-- Image from Unsplash - Free to use -->
+                    <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600&q=80" alt="Premium watch">
+                </div>
+                <div class="card-content">
+                    <h3>Elegant Timepiece</h3>
+                    <p>A sophisticated watch that combines classic design with modern craftsmanship</p>
+                    <div class="card-price">
+                        <span class="price">$299</span>
+                        <a href="#" class="btn btn-primary" style="padding: 0.5rem 1.5rem; font-size: 0.85rem;">View</a>
+                    </div>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-image">
+                    <!-- Image from Unsplash - Free to use -->
+                    <img src="https://images.unsplash.com/photo-1572635196237-14b3f281503f?w=600&q=80" alt="Designer sunglasses">
+                </div>
+                <div class="card-content">
+                    <h3>Designer Sunglasses</h3>
+                    <p>Premium eyewear with UV protection and timeless style</p>
+                    <div class="card-price">
+                        <span class="price">$149</span>
+                        <a href="#" class="btn btn-primary" style="padding: 0.5rem 1.5rem; font-size: 0.85rem;">View</a>
+                    </div>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-image">
+                    <!-- Image from Unsplash - Free to use -->
+                    <img src="https://images.unsplash.com/photo-1491637639811-60e2756cc1c7?w=600&q=80" alt="Luxury handbag">
+                </div>
+                <div class="card-content">
+                    <h3>Luxury Handbag</h3>
+                    <p>Handcrafted leather bag with elegant gold accents</p>
+                    <div class="card-price">
+                        <span class="price">$449</span>
+                        <a href="#" class="btn btn-primary" style="padding: 0.5rem 1.5rem; font-size: 0.85rem;">View</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- All Products Section -->
+    <section class="section" style="background: var(--color-black-light); border-radius: 20px; margin: 2rem auto;">
+        <div class="section-header">
+            <h2>Complete Collection</h2>
+            <div class="section-divider"></div>
+            <p>Browse all our premium products</p>
+        </div>
+        <div class="card-grid">
+            <div class="card">
+                <div class="card-image">
+                    <!-- Image from Unsplash - Free to use -->
+                    <img src="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?w=600&q=80" alt="Camera">
+                </div>
+                <div class="card-content">
+                    <h3>Vintage Camera</h3>
+                    <p>Capture memories with this beautifully restored vintage camera</p>
+                    <div class="card-price">
+                        <span class="price">$399</span>
+                        <a href="#" class="btn btn-primary" style="padding: 0.5rem 1.5rem; font-size: 0.85rem;">View</a>
+                    </div>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-image">
+                    <!-- Image from Unsplash - Free to use -->
+                    <img src="https://images.unsplash.com/photo-1585386959984-a4155224a1ad?w=600&q=80" alt="Perfume">
+                </div>
+                <div class="card-content">
+                    <h3>Signature Fragrance</h3>
+                    <p>An exclusive scent that defines sophistication</p>
+                    <div class="card-price">
+                        <span class="price">$189</span>
+                        <a href="#" class="btn btn-primary" style="padding: 0.5rem 1.5rem; font-size: 0.85rem;">View</a>
+                    </div>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-image">
+                    <!-- Image from Unsplash - Free to use -->
+                    <img src="https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=600&q=80" alt="Sneakers">
+                </div>
+                <div class="card-content">
+                    <h3>Premium Sneakers</h3>
+                    <p>Comfort meets style in these handcrafted sneakers</p>
+                    <div class="card-price">
+                        <span class="price">$259</span>
+                        <a href="#" class="btn btn-primary" style="padding: 0.5rem 1.5rem; font-size: 0.85rem;">View</a>
+                    </div>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-image">
+                    <!-- Image from Unsplash - Free to use -->
+                    <img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=600&q=80" alt="Leather backpack">
+                </div>
+                <div class="card-content">
+                    <h3>Leather Backpack</h3>
+                    <p>Premium leather backpack for the modern professional</p>
+                    <div class="card-price">
+                        <span class="price">$329</span>
+                        <a href="#" class="btn btn-primary" style="padding: 0.5rem 1.5rem; font-size: 0.85rem;">View</a>
+                    </div>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-image">
+                    <!-- Image from Unsplash - Free to use -->
+                    <img src="https://images.unsplash.com/photo-1583394838336-acd977736f90?w=600&q=80" alt="Headphones">
+                </div>
+                <div class="card-content">
+                    <h3>Studio Headphones</h3>
+                    <p>Experience crystal-clear audio with premium studio headphones</p>
+                    <div class="card-price">
+                        <span class="price">$279</span>
+                        <a href="#" class="btn btn-primary" style="padding: 0.5rem 1.5rem; font-size: 0.85rem;">View</a>
+                    </div>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-image">
+                    <!-- Image from Unsplash - Free to use -->
+                    <img src="https://images.unsplash.com/photo-1612817159949-195b6eb9e31a?w=600&q=80" alt="Jewelry">
+                </div>
+                <div class="card-content">
+                    <h3>Gold Jewelry Set</h3>
+                    <p>Elegant gold jewelry collection for special occasions</p>
+                    <div class="card-price">
+                        <span class="price">$599</span>
+                        <a href="#" class="btn btn-primary" style="padding: 0.5rem 1.5rem; font-size: 0.85rem;">View</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Shop With Us Section -->
+    <section class="section">
+        <div class="section-header">
+            <h2>Why Shop With Us</h2>
+            <div class="section-divider"></div>
+            <p>Benefits of choosing SALMA.CC for your premium purchases</p>
+        </div>
+        <div class="features">
+            <div class="feature">
+                <div class="feature-icon">&#128176;</div>
+                <h3>Best Value</h3>
+                <p>Premium quality at competitive prices you won't find elsewhere</p>
+            </div>
+            <div class="feature">
+                <div class="feature-icon">&#128666;</div>
+                <h3>Fast Shipping</h3>
+                <p>Quick and secure delivery right to your doorstep</p>
+            </div>
+            <div class="feature">
+                <div class="feature-icon">&#128274;</div>
+                <h3>Secure Payment</h3>
+                <p>Your transactions are protected with top-tier security</p>
+            </div>
+            <div class="feature">
+                <div class="feature-icon">&#128257;</div>
+                <h3>Easy Returns</h3>
+                <p>Hassle-free returns if you're not completely satisfied</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="section" style="text-align: center; background: linear-gradient(135deg, rgba(212, 175, 55, 0.1) 0%, rgba(196, 30, 58, 0.1) 100%); border-radius: 20px; margin: 2rem auto;">
+        <h2 style="color: var(--color-gold); margin-bottom: 1rem;">Can't Find What You're Looking For?</h2>
+        <p style="color: var(--color-gray); margin-bottom: 2rem; max-width: 500px; margin-left: auto; margin-right: auto;">Contact us for custom orders or specific product inquiries. We're here to help!</p>
+        <div class="btn-group">
+            <a href="mailto:info@salma.cc" class="btn btn-primary">Contact Us</a>
+            <a href="about.html" class="btn btn-secondary">Learn More</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>SALMA.CC</h4>
+                <p>Your destination for premium quality products and exceptional service. Elegance meets excellence.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="home.html">Home</a></li>
+                    <li><a href="about.html">About Me</a></li>
+                    <li><a href="products.html">Products</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Contact</h4>
+                <p>Email: info@salma.cc</p>
+                <p>Follow us on social media</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 SALMA.CC. All rights reserved. Made with <span>&hearts;</span></p>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+        function toggleMenu() {
+            document.querySelector('.nav-links').classList.toggle('active');
+        }
+    </script>
+</body>
+</html>
